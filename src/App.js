@@ -11,6 +11,7 @@ import { UIProvider } from './context/UIContext';
 import Snake from './pages/projecs/Snake';
 import ToDoList from './pages/projecs/ToDoList';
 import useTheme from './hooks/useTheme';
+import Japanese from './pages/projecs/Japanese';
 
 const basename = ''; /*  '/website-business-card/' or ''  */
 
@@ -40,6 +41,7 @@ function App() {
                   <Route path={'/projects'} element={<Projects theme={theme}/>}/>
                   <Route path={'/projects/snake'} element={<Snake/>}/>
                   <Route path={'/projects/todolist'} element={<ToDoList/>}/>
+                  <Route path={'/projects/japanese'} element={<Japanese/>}/>
                   <Route path={'/notes'} element={<Notes theme={theme}/>}/>
                   <Route path='*' element={<Navigate to='/home'/>}/>
                 </Routes>

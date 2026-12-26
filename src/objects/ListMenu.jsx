@@ -32,7 +32,7 @@ const ListMenu = ({ theme }) => {
   return (
     <List>
       {drawerList.map(({ name, path, Icon }, index) => (
-        <ListItemButton key={index}  sx={{ padding: 0 }}>
+        <ListItemButton key={index} sx={{ padding: 0 }}>
           <Link to={path} style={{ paddingBlock: '10px', display: 'flex', alignItems: 'center', minWidth: '100%', textDecorationLine: 'none' }} onClick={() => setDrawerOpen(false)} >
             <ListItemIcon sx={{ padding: 0, minWidth: 0, marginLeft: 3, marginRight: 1 }}>
               {<Icon/>}

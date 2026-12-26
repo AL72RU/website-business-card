@@ -10,7 +10,7 @@ const Sidebar = ({ theme }) => {
       sx={{ display: { xs: 'none', sm: 'block' }}}
       padding={1}
     >
-      <Box position='fixed' >
+      <Box>
         <ListMenu theme={theme} />
       </Box>
     </Box>

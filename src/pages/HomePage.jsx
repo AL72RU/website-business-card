@@ -33,21 +33,21 @@ export default function HomePage() {
         {'Home Page'}
       </Typography>
 
-      <br/>
-      <Typography >
-        {'Testing full screen mode for mobile devices.'}
-      </Typography>
-      <Typography >
-        {'The blue box should go full screen and hide the navigation bar.'}
-      </Typography>
+      {/*<br/>*/}
+      {/*<Typography >*/}
+      {/*  {'Testing full screen mode for mobile devices.'}*/}
+      {/*</Typography>*/}
+      {/*<Typography >*/}
+      {/*  {'The blue box should go full screen and hide the navigation bar.'}*/}
+      {/*</Typography>*/}
 
-      <div className={'container-01'}>
-        <div className={'inner-container-01'} id={'container-01'}>
-          <div className={'button-container-01'}>
-            <button onClick={toggleFullScreen} className={'button-01'}>Toggle full screen mode</button>
-          </div>
-        </div>
-      </div>
+      {/*<div className={'container-01'}>*/}
+      {/*  <div className={'inner-container-01'} id={'container-01'}>*/}
+      {/*    <div className={'button-container-01'}>*/}
+      {/*      <button onClick={toggleFullScreen} className={'button-01'}>Toggle full screen mode</button>*/}
+      {/*    </div>*/}
+      {/*  </div>*/}
+      {/*</div>*/}
     </Box>
   );
 }
