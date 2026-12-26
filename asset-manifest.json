@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/website-business-card/static/css/main.89aa2d9c.css",
-    "main.js": "/website-business-card/static/js/main.5fa909a9.js",
+    "main.js": "/website-business-card/static/js/main.a6ed5f54.js",
     "static/js/453.48a11019.chunk.js": "/website-business-card/static/js/453.48a11019.chunk.js",
     "index.html": "/website-business-card/index.html",
     "main.89aa2d9c.css.map": "/website-business-card/static/css/main.89aa2d9c.css.map",
-    "main.5fa909a9.js.map": "/website-business-card/static/js/main.5fa909a9.js.map",
+    "main.a6ed5f54.js.map": "/website-business-card/static/js/main.a6ed5f54.js.map",
     "453.48a11019.chunk.js.map": "/website-business-card/static/js/453.48a11019.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.89aa2d9c.css",
-    "static/js/main.5fa909a9.js"
+    "static/js/main.a6ed5f54.js"
   ]
 }
